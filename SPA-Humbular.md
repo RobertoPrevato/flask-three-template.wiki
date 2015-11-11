@@ -10,3 +10,10 @@ The **spa-humbular** branch contains a project template, offering:
 
 This project template is a good starting point to start a Flask Single Page Application with custom authentication and authorization strategies ready to use.
 The code of the provided MembershipProvider can be easily modified to adapt to specific needs, since it is organized in small files in different folders (bll, dalmongo).
+
+## Admin login panel
+The provided login panel can be used, with basic authentication, to login to the administrative area ("/admin"). 
+
+![admin-login-panel](http://ugrose.com/content/demos/humbular/images/admin-login-panel.png)
+
+In order to be able to perform login with a user, it is necessary to add a user to the application, using the provided users management script (adminuser.py). The script is a small console application using argparse module, therefore it contains an help.
