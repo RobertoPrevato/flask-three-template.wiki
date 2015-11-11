@@ -27,7 +27,7 @@ Windows:
 ```bash
   pip install virtualenv
 ```
-Virtualenv allows to create local Python environments, in order to not install packages globally in the system.
+Virtualenv allows to create local Python environments, in order to avoid installing packages globally in the system.
 
 For further information about virtualenv and pip, the lecture of this detailed article is recommended: [http://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/](http://www.dabapps.com/blog/introduction-to-pip-and-virtualenv-python/).
 
