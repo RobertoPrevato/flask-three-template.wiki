@@ -62,3 +62,10 @@ I found that the easiest way is to use Python easy_install and the package provi
 ```bash
 easy_install http://www.voidspace.org.uk/downloads/pycrypto26/pycrypto-2.6.win32-py2.7.exe
 ```
+
+## Finally
+Finally, run the server.py file using the python from the new environment. For example, from the command line would be:
+```bash
+env/bin/python server.py
+```
+If using an IDE like PyCharm, configure your project to use the local Python environment.
