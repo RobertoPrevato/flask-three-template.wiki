@@ -17,10 +17,12 @@ Should display something like: "_pip 1.5.4 from /usr/lib/python2.7/dist-packages
 
 The second, **virtualenv**, is a useful tool to create Python virtual environments. 
 If virtualenv is not installed, it should be installed from a command line this way:
+
 Linux:
 ```bash
 $ sudo pip install virtualenv
 ```
+
 Windows:
 ```bash
   pip install virtualenv
