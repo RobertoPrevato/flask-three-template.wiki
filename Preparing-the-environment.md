@@ -1,7 +1,7 @@
 This page describes how to set up the environment, to run the Flask project template.
 
 ## Python
-Unless already installed, it is necessary to install [Python](https://www.python.org/downloads/): either 2.x or 3.x is fine.
+Unless already installed, it is necessary to install [Python](https://www.python.org/downloads/): either 2.x or 3.x.
 
 ## Preparing the Python environment
 To prepare the Python environment, these two tools should be used:
