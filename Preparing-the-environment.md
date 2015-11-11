@@ -13,7 +13,7 @@ If in doubt, run the following command in a bash / command line:
 ```bash
 pip -V
 ```
-Should display something like: "_pip 1.5.4 from /usr/lib/python2.7/dist-packages (python 2.7)_".
+This should display something like: "_pip 1.5.4 from /usr/lib/python2.7/dist-packages (python 2.7)_".
 
 The second, **virtualenv**, is a useful tool to create Python virtual environments. 
 If virtualenv is not installed, it should be installed from a command line this way:
