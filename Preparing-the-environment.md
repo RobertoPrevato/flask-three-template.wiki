@@ -7,6 +7,7 @@ Unless already installed, it is necessary to install [Python](https://www.python
 To prepare the Python environment, these two tools should be used:
 * pip
 * virtualenv
+
 The first, **pip**, comes together with Python installers, and should be already installed by default in any Linux distribution.
 If in doubt, run the following command in a bash / command line:
 ```bash
@@ -35,8 +36,27 @@ virtualenv env
 ```
 This will create a new Python virtual environment inside the folder **env**. Now is possible to start installing the required modules inside this environment.
 
-* Python.
-* [Flask](http://flask.pocoo.org/).
-* [Flask-Babel](https://pythonhosted.org/Flask-Babel/).
+## Installing the required modules
+From the command line, run the following commands from the project directory:
+```bash
+env/bin/pip install Flask
+env/bin/pip install Flask-Babel
+```
+
+**NB**: it is important to use the pip of the newly created virtual environment, not the global one which is linked by the environment PATH variable. So, under Linux, either run "env/bin/pip", or cd into env/bin, then use "./pip". For Windows users, same concept: use the pip included in the env folder.
+
+Any branch other than **empty-project**, require also the following modules:
 * pymongo.
 * pycrypto.
+
+```bash
+env/bin/pip install pymongo
+env/bin/pip install pycrypto
+```
+
+**Note for Windows users**:
+Installing the Crypto package under Windows is a bit more complicated than in Linux.
+I found that the easiest way is to use Python easy_install and the package provided by voidspace.org.uk:
+```bash
+easy_install http://www.voidspace.org.uk/downloads/pycrypto26/pycrypto-2.6.win32-py2.7.exe
+```
