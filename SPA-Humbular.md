@@ -1,4 +1,4 @@
-The **spa-humbular** branch contains a project template, offering: 
+The **spa-humbular** branch contains a Single Page Application project template, offering: 
 * server side localization strategy using Flask-Babel, .po and .mo files.
 * custom server side authentication and authorization strategies, using function decorators for authorization; an implementation of membership provider and membership structures for a MongoDB
 * single page application project template; using a client side technology stack freely inspired by Durandal web framework, called [Humbular](https://github.com/RobertoPrevato/Humbular)
