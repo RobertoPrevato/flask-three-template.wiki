@@ -12,6 +12,13 @@ It includes:
 * localization strategy
 
 ## How to define a new administrative panel
+The following things need to be defined, in order to implement a new administrative panel that takes advantage of the provided architecture:
+
+* administrative panel model
+* form template
+* client side routing
+* server side routes; bll and dal code
+
 (work in progress...)
 
 ### Client side routing
