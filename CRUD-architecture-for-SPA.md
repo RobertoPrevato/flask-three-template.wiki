@@ -13,3 +13,6 @@ It includes:
 
 ## How to define a new administrative panel
 (work in progress...)
+
+### Client side routing
+![client side routing](http://ugrose.com/content/demos/humbular/images/route-config.png)
