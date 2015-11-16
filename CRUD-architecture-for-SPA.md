@@ -39,7 +39,7 @@ R("base-instantiable", ["extend"], function (Extend) {
 });
 ```
 
-Then, in another file you can define a derived instantiable that inherits the prototype:
+Then, in another file you can define a derived instantiable that inherits its prototype, possibly overriding base functions:
 ```js
 R("more-specific-instantiable", ["base-instantiable"], function (BaseInstantiable) {
     return BaseInstantiable.extend({
@@ -71,7 +71,7 @@ R("users-panel", ["admin-panel", "user-services"], function (AdminPanel, Service
 <a href="http://ugrose.com/content/demos/humbular/images/admin-panel.png" target="_blank">
 ![client side routing](http://ugrose.com/content/demos/humbular/images/admin-panel.png)</a>
 
-It should contain:
+It should generally contain:
 * default properties (that will be automatically converted to Knockout observables, in every instance of the function)
 ```js
     defaults: {
@@ -83,8 +83,11 @@ It should contain:
     },
 ```
 * listUrl: the url at which the list is displayed (recommended: a hash route)
-* formView: template id used to display the input form (both creation and edit)
+* formView: template id used to display the input form (both creation and edit) - of course this is not required if the object doesn't require editing or creation
 * services: the object providing the functions that connect to the server side (usually, AJAX requests)
+* schema: the validation schema used by the [DataEntry widget](https://github.com/RobertoPrevato/jQuery-DataEntry)
+* table: the table options used by the [KingTable widget](https://github.com/RobertoPrevato/jQuery-KingTable)
+
 ```js
 //
 //  Services for the users admin
