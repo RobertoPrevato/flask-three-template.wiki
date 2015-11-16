@@ -5,6 +5,7 @@ As a working example, the user management feature has been used.
 
 It includes:
 * a strategy to define client side routing; services; models and templates
-* the use of [KingTable](https://github.com/RobertoPrevato/jQuery-KingTable) widget to create administrative tables
+* integration of the [KingTable](https://github.com/RobertoPrevato/jQuery-KingTable) widget to create administrative tables
+* integration of the [DataEntry](https://github.com/RobertoPrevato/jQuery-DataEntry) widget to implement forms validation
 * error handling strategy
 * localization strategy
