@@ -113,3 +113,53 @@ R("user-services", [], function () {
 ### Client side routing
 <a href="http://ugrose.com/content/demos/humbular/images/router-config.png" target="_blank">
 ![client side routing](http://ugrose.com/content/demos/humbular/images/router-config.png)</a>
+
+
+This example shows how to define client side routes, for the administration of users:
+Note how the parameters are extended with a parameter that instructs the administrative panel about what template it needs to display (e.g. list view; edit view; creation view).
+```js
+//
+//  Router configuration for users admin
+//
+R("app.admin.routes", [
+  "app",
+  "routes",
+  "users-panel"], function (app, Routes, UsersPanel) {
+
+  _.extend(Routes, {
+    "/users": {
+      get: function (e, params) {
+        app.go(UsersPanel, _.extend(params, {
+          __view: "list"
+        }));
+      }
+    },
+    "/create/user": {
+      get: function (e, params) {
+        app.go(UsersPanel, _.extend(params, {
+          __view: "creation"
+        }));
+      }
+    },
+    "/user/:id": {
+      get: function (e, params) {
+        app.go(UsersPanel, _.extend(params, {
+          __view: "edit"
+        }));
+      }
+    },
+```
+The "__view" parameter is then read inside the common code defined for the "admin-panel" module:
+```js
+    handleParams: function (params) {
+      if (!params) params = { __view: "list" };
+      //function to use to handle url changes;
+      var self = this, view = params.__view;
+      if (!self.form) self.set("form", {});
+      self.view = view;
+      switch (view)
+      {
+          // ...
+      }
+    },
+``` 
