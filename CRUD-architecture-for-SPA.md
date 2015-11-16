@@ -1,7 +1,8 @@
 The branch **spa-humbular** includes a strategy to implement SPA administrative sides with CRUD functionalities.
 As a working example, the user management feature has been used.
 
-![crud-architecture](http://ugrose.com/content/demos/humbular/images/crud-architecture.gif)
+<a href="http://ugrose.com/content/demos/humbular/images/crud-architecture.gif" target="_blank">
+![crud-architecture](http://ugrose.com/content/demos/humbular/images/crud-architecture.gif)</a>
 
 It includes:
 * a strategy to define client side routing; services; models and templates
