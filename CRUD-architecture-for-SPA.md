@@ -15,4 +15,4 @@ It includes:
 (work in progress...)
 
 ### Client side routing
-![client side routing](http://ugrose.com/content/demos/humbular/images/route-config.png)
+![client side routing](http://ugrose.com/content/demos/humbular/images/router-config.png)
