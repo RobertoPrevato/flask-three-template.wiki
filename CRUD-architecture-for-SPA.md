@@ -84,6 +84,28 @@ It should contain:
 ```
 * listUrl: the url at which the list is displayed (recommended: a hash route)
 * formView: template id used to display the input form (both creation and edit)
+* services: the object providing the functions that connect to the server side (usually, AJAX requests)
+```js
+//
+//  Services for the users admin
+//
+R("user-services", [], function () {
+  return {
+    save: function (params) {
+      return $.ajax({
+        url: "/admin/saveuser",
+        type: "POST",
+        data: JSON.stringify(params.data),
+        dataType: "json",
+        contentType: "application/json",
+        context: params.context
+      }).promise();
+    },
+    getDetails: function (params) {},
+    getFormData: function (params) {},
+   //...
+```
+
 
 ### Client side routing
 <a href="http://ugrose.com/content/demos/humbular/images/router-config.png" target="_blank">
