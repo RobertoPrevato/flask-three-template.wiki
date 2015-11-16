@@ -21,7 +21,7 @@ The following things need to be defined, in order to implement a new administrat
 * server side routes; bll and dal code
 
 ### Administrative panel model
-Since the spa-humbular utilizes [Knockout](http://knockoutjs.com/); you basically need to define models and html templates. To do so, the useful **extend** function from Backbone has been adopted; so you can easily organize your reusable code in base instantiable objects; then extend those objects to define something like "derived classes".
+Since the spa-humbular utilizes [Knockout](http://knockoutjs.com/) library for dual-way binding; you basically need to define models and html templates. To do so, the useful **extend** function from Backbone has been adopted; so you can easily organize your reusable code in base instantiable objects; then extend those objects to define something like "derived classes".
 > **Note**: of course, if you like to follow the "last shout of the hanged man", in terms of innovation, you can use a transpiler and use the EcmaScript6 Class instead. But for the sake of simplicity, I personally still prefer to use the EcmaScript5 way; which never let me down anyway.
 
 So, for example:
