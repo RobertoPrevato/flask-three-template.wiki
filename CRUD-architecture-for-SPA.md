@@ -9,3 +9,6 @@ It includes:
 * integration of the [DataEntry](https://github.com/RobertoPrevato/jQuery-DataEntry) widget to implement forms validation
 * error handling strategy
 * localization strategy
+
+## How to define a new administrative panel
+(work in progress...)
