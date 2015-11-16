@@ -212,8 +212,8 @@ For example:
 > Note: the input elements `name` property is used to define the fields validation, using the [DataEntry widget](https://github.com/RobertoPrevato/jQuery-DataEntry).
 
 ### Server side
-Below is an example of server side method that receives form data, to create or update an item.
-> Note: in this example, POST method is used. A more rigorous HTTP method would be PUT; for idempotent operations (i.e. the same function is used for creating a new item; or updating an existing one).
+Below is an example of server side method that receives form data, to create or update an item; then a method that returns object details, given an id; finally a method that returns data to display a form (e.g. list of application supported roles).
+> Note: in the create/update example, POST method is used. A more rigorous HTTP method would be PUT; for idempotent operations (i.e. the same function is used for creating a new item; or updating an existing one). But, unless you want to implement a RESTful application; POST works just fine.
 
 ```py
 @admin.route("/admin/saveuser", methods=["POST"])
@@ -223,4 +223,43 @@ def adminsaveuser():
     data = request.get_json()
     if data is None:
         return "Missing data.", 400, {"Content-Type": "text/plain"}
+    if data["id"]:
+        # edit account
+        success, result = app.membership.update_account(data)
+    else:
+        # create account
+        success, result = app.membership.create_account(data)
+    return json.dumps(data.__dict__)
+
+
+@admin.route("/admin/getuserdetails", methods=["POST"])
+@auth(required_roles=["admin"])
+def admingetuserdetails():
+    data = request.form
+    if not data or "id" not in data:
+        return "Missing id.", 400, {"Content-Type": "text/plain"}
+
+    data = app.membership.get_account_by_id(data["id"])
+    if data is None:
+        return json.dumps(None)
+    return json.dumps(data.__dict__)
+
+
+@admin.route("/admin/getuserformdata", methods=["POST"])
+@auth(required_roles=["admin"])
+def admingetuserformdata():
+    """
+    Returns the data required to render the user form (e.g. the list of application supported roles)
+    It should also contain the object data structure.
+    """
+    data = {
+        "roles": [
+            "admin",
+            "superuser",
+            "customer",
+            "sgherro",
+            "beholder"
+        ] # application supported roles
+    }
+    return json.dumps(data)
 ```
