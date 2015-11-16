@@ -22,4 +22,5 @@ The following things need to be defined, in order to implement a new administrat
 (work in progress...)
 
 ### Client side routing
-[![client side routing](http://ugrose.com/content/demos/humbular/images/router-config.png)](http://ugrose.com/content/demos/humbular/images/router-config.png)
+<a href="http://ugrose.com/content/demos/humbular/images/router-config.png" target="_blank">
+![client side routing](http://ugrose.com/content/demos/humbular/images/router-config.png)</a>
