@@ -150,6 +150,10 @@ R("app.admin.routes", [
       }
     },
 ```
+The **app.go** function takes care of performing the following actions:
+1. if the panel that is currently displayed is not an instance of the same type of the first parameter; it disposes it, a new instance of the model type is created and set as the current app view
+2. if no panel is displayed, or if the panel that is currently displayed is an instance of the same type, and the model defines a function called "handleParams"; then this function is called, instead of creating a new instance of model.
+
 The "__view" parameter is then read inside the common code defined for the "admin-panel" module:
 ```js
     handleParams: function (params) {
