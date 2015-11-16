@@ -52,7 +52,22 @@ R("more-specific-instantiable", ["base-instantiable"], function (BaseInstantiabl
 
 The spa-humbular template includes a base "model" definition, with useful methods that include support for custom events; and functions to work with Knockout. This "model" can be used effectively to define any model of your application.
 
-The base model for administrative panels is defined with name "admin-panel".
+The base model for administrative panels is defined with name "admin-panel"; and it can be used as a good starting point for CRUD panels.
+```js
+//
+//  Users admin panel.
+//
+R("users-panel", ["admin-panel", "user-services"], function (AdminPanel, Services) {
+
+  return AdminPanel.extend({
+    id: "users-panel",
+    listUrl: "#/users",
+    formView: "user-form",
+    editItemTitle: I.t("voc.EditUser"),
+    createItemTitle: I.t("voc.CreateNewUser"),
+    services: Services,
+//...
+```
 <a href="http://ugrose.com/content/demos/humbular/images/admin-panel.png" target="_blank">
 ![client side routing](http://ugrose.com/content/demos/humbular/images/admin-panel.png)</a>
 
