@@ -7,8 +7,8 @@ It includes:
 * a strategy to define client side routing; services; models and templates
 * integration of the [KingTable](https://github.com/RobertoPrevato/jQuery-KingTable) widget to create administrative tables
 * integration of the [DataEntry](https://github.com/RobertoPrevato/jQuery-DataEntry) widget to implement forms validation
-* reusable error handling strategy
-* reusable logic to display preloaders
+* error handling strategy
+* logic to display preloaders
 * localization strategy
 
 ## How to define a new administrative panel
