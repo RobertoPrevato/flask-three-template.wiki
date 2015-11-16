@@ -115,7 +115,8 @@ R("user-services", [], function () {
 ![client side routing](http://ugrose.com/content/demos/humbular/images/router-config.png)</a>
 
 
-This example shows how to define client side routes, for the administration of users:
+This example shows how to define client side routes, for the administration of users.
+
 Note how the parameters are extended with a parameter that instructs the administrative panel about what template it needs to display (e.g. list view; edit view; creation view).
 ```js
 //
