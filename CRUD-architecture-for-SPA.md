@@ -131,21 +131,21 @@ R("app.admin.routes", [
     "/users": {
       get: function (e, params) {
         app.go(UsersPanel, _.extend(params, {
-          __view: "list"
+          view: "list"
         }));
       }
     },
     "/create/user": {
       get: function (e, params) {
         app.go(UsersPanel, _.extend(params, {
-          __view: "creation"
+          view: "creation"
         }));
       }
     },
     "/user/:id": {
       get: function (e, params) {
         app.go(UsersPanel, _.extend(params, {
-          __view: "edit"
+          view: "edit"
         }));
       }
     },
