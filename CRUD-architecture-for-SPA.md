@@ -213,7 +213,7 @@ For example:
 
 ### Server side
 Below is an example of server side method that receives form data, to create or update an item; then a method that returns object details, given an id; finally a method that returns data to display a form (e.g. list of application supported roles).
-> Note: in the create/update example, POST method is used. A more rigorous HTTP method would be PUT; for idempotent operations (i.e. the same function is used for creating a new item; or updating an existing one). But, unless you want to implement a RESTful application; POST works just fine.
+> Note: in the create/update example, POST method is used. A more rigorous HTTP method would be PUT; for idempotent operations (i.e. the same function is used for creating a new item; or updating an existing one). But, unless you want to implement a RESTful application; POST works just fine and there is nothing bad about it.
 
 ```py
 @admin.route("/admin/saveuser", methods=["POST"])
