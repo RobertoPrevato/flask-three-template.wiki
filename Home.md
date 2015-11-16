@@ -3,6 +3,7 @@ Welcome to the flask-three-template wiki!
 ## Getting started
 * [How to set up the environment](https://github.com/RobertoPrevato/flask-three-template/wiki/Preparing-the-environment).
 * [Users management](https://github.com/RobertoPrevato/flask-three-template/wiki/Users-management).
+* [CRUD architecture for SPA](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA).
 
 ## Templates
 The repository includes different project templates:
