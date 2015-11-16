@@ -18,7 +18,7 @@ In order to implement a new administrative panel that takes advantage of the pro
 * [administrative panel model](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#how-to-define-a-new-administrative-panel)
 * [client side routing](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#client-side-routing)
 * [form template](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#form-template)
-* server side routes; bll and dal code
+* [server side routes, bll and dal code](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#server-side)
 
 ### Administrative panel model
 Since the spa-humbular utilizes [Knockout](http://knockoutjs.com/) library for dual-way binding; you basically need to define models and html templates, to implement HTML views. To do so, the useful **extend** function from [Backbone](http://backbonejs.org/) has been adopted; so you can easily organize your reusable code in base instantiable objects; then extend those objects to define something like "derived classes".
@@ -209,4 +209,18 @@ For example:
   </div>
 </div>
 ```
-> Note: the input elements `name` property is used to define the fields validation, using the [DataEntry widget](https://github.com/RobertoPrevato/jQuery-DataEntry)
+> Note: the input elements `name` property is used to define the fields validation, using the [DataEntry widget](https://github.com/RobertoPrevato/jQuery-DataEntry).
+
+### Server side
+Below is an example of server side method that receives form data, to create or update an item.
+> Note: in this example, POST method is used. A more rigorous HTTP method would be PUT; for idempotent operations (i.e. the same function is used for creating a new item; or updating an existing one).
+
+```py
+@admin.route("/admin/saveuser", methods=["POST"])
+@auth(required_roles=["admin"])
+def adminsaveuser():
+    """Returns the list of application users"""
+    data = request.get_json()
+    if data is None:
+        return "Missing data.", 400, {"Content-Type": "text/plain"}
+```
