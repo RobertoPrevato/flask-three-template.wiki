@@ -35,6 +35,7 @@ R("base-instantiable", ["extend"], function (Extend) {
          alert("Hello!");
       }
   });
+  return BaseInstantiable;
 });
 ```
 
@@ -54,6 +55,20 @@ The spa-humbular template includes a base "model" definition, with useful method
 The base model for administrative panels is defined with name "admin-panel".
 <a href="http://ugrose.com/content/demos/humbular/images/admin-panel.png" target="_blank">
 ![client side routing](http://ugrose.com/content/demos/humbular/images/admin-panel.png)</a>
+
+It should contain:
+* default properties (that will be automatically converted to Knockout observables, in every instance of the function)
+```js
+    defaults: {
+      data: {}, //stores the object data (for edit views; or create new)
+      error: void(0),
+      loading: false,
+      subtemplate: "tableview",
+      formtitle: ""
+    },
+```
+* listUrl: the url at which the list is displayed (recommended: a hash route)
+* formView: template id used to display the input form (both creation and edit)
 
 ### Client side routing
 <a href="http://ugrose.com/content/demos/humbular/images/router-config.png" target="_blank">
