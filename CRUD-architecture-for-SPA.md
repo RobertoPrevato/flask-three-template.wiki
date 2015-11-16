@@ -209,3 +209,4 @@ For example:
   </div>
 </div>
 ```
+> Note: the input elements `name` property is used to define the fields validation, using the [DataEntry widget](https://github.com/RobertoPrevato/jQuery-DataEntry)
