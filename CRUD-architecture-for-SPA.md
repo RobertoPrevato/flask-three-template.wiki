@@ -15,9 +15,9 @@ It includes:
 ## How to define a new administrative panel
 The following things need to be defined, in order to implement a new administrative panel that takes advantage of the provided architecture:
 
-* administrative panel model
-* form template
-* client side routing
+* [administrative panel model](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#how-to-define-a-new-administrative-panel)
+* [client side routing](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#client-side-routing)
+* [form template](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#form-template)
 * server side routes; bll and dal code
 
 ### Administrative panel model
