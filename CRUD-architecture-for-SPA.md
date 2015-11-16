@@ -20,7 +20,40 @@ The following things need to be defined, in order to implement a new administrat
 * client side routing
 * server side routes; bll and dal code
 
-(work in progress...)
+### Administrative panel model
+Since the spa-humbular utilizes [Knockout](http://knockoutjs.com/); you basically need to define models and html templates. To do so, the useful **extend** function from Backbone has been adopted; so you can easily organize your reusable code in base instantiable objects; then extend those objects to define something like "derived classes".
+> **Note**: of course, if you like to follow the "last shout of the hanged man", in terms of innovation, you can use a transpiler and use the EcmaScript6 Class instead. But for the sake of simplicity, I personally still prefer to use the EcmaScript5 way; which never let me down anyway.
+
+So, for example:
+```js
+R("base-instantiable", ["extend"], function (Extend) {
+  var BaseInstantiable = function () {};
+  BaseInstantiable.extend = Extend;
+
+  _.extend(BaseInstantiable.prototype, {
+      sayHello: function () {
+         alert("Hello!");
+      }
+  });
+});
+```
+
+Then, in another file you can define a derived instantiable that inherits the prototype:
+```js
+R("more-specific-instantiable", ["base-instantiable"], function (BaseInstantiable) {
+    return BaseInstantiable.extend({
+        sayGoodbye: function () {
+            alert("Goodbye!");
+        }
+    });
+});
+```
+
+The spa-humbular template includes a base "model" definition, with useful methods that include support for custom events; and functions to work with Knockout. This "model" can be used effectively to define any model of your application.
+
+The base model for administrative panels is defined with name "admin-panel".
+<a href="http://ugrose.com/content/demos/humbular/images/admin-panel.png" target="_blank">
+![client side routing](http://ugrose.com/content/demos/humbular/images/admin-panel.png)</a>
 
 ### Client side routing
 <a href="http://ugrose.com/content/demos/humbular/images/router-config.png" target="_blank">
