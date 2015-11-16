@@ -18,7 +18,7 @@ In order to implement a new administrative panel that takes advantage of the pro
 * [administrative panel model](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#how-to-define-a-new-administrative-panel)
 * [client side routing](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#client-side-routing)
 * [form template](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#form-template)
-* [server side routes, bll and dal code](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#server-side)
+* [server side routes](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#server-side)
 
 ### Administrative panel model
 Since the spa-humbular utilizes [Knockout](http://knockoutjs.com/) library for dual-way binding; you basically need to define models and html templates, to implement HTML views. To do so, the useful **extend** function from [Backbone](http://backbonejs.org/) has been adopted; so you can easily organize your reusable code in base instantiable objects; then extend those objects to define something like "derived classes".
