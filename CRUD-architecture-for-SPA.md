@@ -21,8 +21,8 @@ In order to implement a new administrative panel that takes advantage of the pro
 * [server side routes](https://github.com/RobertoPrevato/flask-three-template/wiki/CRUD-architecture-for-SPA#server-side)
 
 ### Administrative panel model
-Since the spa-humbular utilizes [Knockout](http://knockoutjs.com/) library for dual-way binding; you basically need to define models and html templates, to implement HTML views. To do so, the useful **extend** function from [Backbone](http://backbonejs.org/) has been adopted; so you can easily organize your reusable code in base instantiable objects; then extend those objects to define something like "derived classes".
-> **Note**: of course, if you like to follow the "last shout of the hanged man", in terms of innovation, you can use a transpiler and use the EcmaScript6 Class instead. But for the sake of simplicity, I personally still prefer to use the EcmaScript5 way; which never let me down anyway.
+Since the spa-humbular utilizes [Knockout](http://knockoutjs.com/) library for dual-way binding; to implement HTML views it`s basically needed to define models and html templates. To do so, the useful **extend** function from [Backbone](http://backbonejs.org/) has been adopted; to easily organize the reusable code in base instantiable objects; then extend those objects to define something like "derived classes".
+> **Note**: of course, if you like to follow the "last shout of the hanged man" in terms of innovation, you can use a transpiler and use the EcmaScript6 Class instead. But for the sake of simplicity, I personally still prefer to use the EcmaScript5; which never let me down anyway.
 
 So, for example:
 ```js
@@ -39,7 +39,7 @@ R("base-instantiable", ["extend"], function (Extend) {
 });
 ```
 
-Then, in another file you can define a derived instantiable that inherits its prototype, possibly overriding base functions:
+Then, in another file a derived instantiable is defined using **extend**, possibly overriding base functions:
 ```js
 R("more-specific-instantiable", ["base-instantiable"], function (BaseInstantiable) {
     return BaseInstantiable.extend({
