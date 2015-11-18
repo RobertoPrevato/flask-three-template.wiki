@@ -55,8 +55,7 @@ Any branch other than **empty-project**, require also the following dependencies
 > Note: pycrypto requires the python-dev tools to be installed! python-dev should be installed for Python2; python3-dev for Python3
 
 ```bash
-sudo apt-get install python-dev
-# or python3-dev, to use Python 3
+sudo apt-get install python-dev # or python3-dev, to use Python 3
 env/bin/pip install pymongo
 env/bin/pip install pycrypto
 ```
