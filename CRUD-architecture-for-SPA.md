@@ -12,6 +12,20 @@ It includes:
 * logic to display preloaders
 * localization strategy
 
+## How to login to the administrative side
+In order to test the CRUD page; it is necessary to login into the administrative side. To do so, it is necessary to create an admin user, using the provided script to administer users (adminuser.py).
+
+First, add an admin user using the script I provided:
+```bash
+env/bin/python adminuser.py -k test@test.com -p abc123$ -o add -r admin
+```
+
+Then navigate to the /admin/login page and try to login with the parameters used above (for example):
+Email: test@test.com
+Password: abc123$
+
+At this point, the page should redirect to the the admin side of the application, where CRUD pages can be seen under Application > Users; and KingTable widgets for application messages, exceptions and sessions.
+
 ## How to define a new administrative panel
 In order to implement a new administrative panel that takes advantage of the provided architecture, the following things need to be defined:
 
