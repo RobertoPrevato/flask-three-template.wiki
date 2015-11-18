@@ -47,13 +47,16 @@ env/bin/pip install Flask-Babel
 
 **NB**: it is important to use the pip of the newly created virtual environment, not the global one which is linked by the environment PATH variable. So, under Linux, either run "env/bin/pip", or cd into env/bin, then use "./pip". For Windows users, same concept: use the pip included in the env folder.
 
-Any branch other than **empty-project**, require also the following modules, and **pycrypto requires also python-dev**
+Any branch other than **empty-project**, require also the following dependencies:
 * python-dev
 * pymongo.
 * pycrypto.
 
+> Note: pycrypto requires the python-dev tools to be installed! python-dev should be installed for Python2; python3-dev for Python3
+
 ```bash
 sudo apt-get install python-dev
+# or python3-dev, to use Python 3
 env/bin/pip install pymongo
 env/bin/pip install pycrypto
 ```
