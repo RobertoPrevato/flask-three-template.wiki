@@ -13,9 +13,9 @@ It includes:
 * localization strategy
 
 ## How to login to the administrative side
-In order to test the CRUD page; it is necessary to login into the administrative side. To do so, it is necessary to create an admin user, using the provided script to administer users (adminuser.py).
+In order to test the CRUD pages; it is necessary to login into the administrative side. To do so, it is necessary to create an admin user, using the provided script to administer users (adminuser.py).
 
-First, add an admin user using the script I provided:
+First, add an admin user using the command:
 ```bash
 env/bin/python adminuser.py -k test@test.com -p abc123$ -o add -r admin
 ```
