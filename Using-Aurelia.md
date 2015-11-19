@@ -29,6 +29,7 @@ Some dependencies require a connection to GitHub (this was a decision from Aurel
 
 > Note: sometimes, jspm gives error because its cache must be cleared. In this case; try to run: **jspm cc** and then again, **jspm install -y**
 
+## Starting the application server
 When all dependencies are installed, cd into /app/aurelia and run this command:
 **gulp watch**
 This will generate the EcmaScript5 code into /static/script, and start monitoring source code inside /app/aurelia for changes.
