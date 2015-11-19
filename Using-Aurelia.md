@@ -1,4 +1,4 @@
-The spa-aurelia project template has been created modifying the official Aurelia navigation-app template, and includes:
+The **spa-aurelia** project template has been created modifying the official Aurelia navigation-app template, and includes:
 * Gulp task to watch files for changes, and _transpile_ EcmaScript6 source code into EcmaScript5 code
 * Separation of the source code from the generated code: in this template, the EcmaScript 6 source code is contained in /app/aurealia/src/, while the generated EcmaScript5 code is deployed inside /app/static/scripts.
 
