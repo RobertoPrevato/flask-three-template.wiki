@@ -48,5 +48,5 @@ At this point, is possible to run also the Flask server, and visit the applicati
 env/bin/python server.py
 ```
 
-## Transpilation
-The spa-aurelia template is using babel, for transpilation.
+## Aurelia official documentation
+Refer to the official [Aurelia documentation](aurelia.io/docs.html#/aurelia/framework/latest/doc/article/getting-started), for more information about how to use Aurelia.
