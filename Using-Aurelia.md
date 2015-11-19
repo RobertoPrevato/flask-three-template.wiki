@@ -31,13 +31,15 @@ Some dependencies require a connection to GitHub (this was a decision from Aurel
 
 ## Starting the application server
 When all dependencies are installed, cd into /app/aurelia and run this command:
-**gulp watch**
-This will generate the EcmaScript5 code into /static/script, and start monitoring source code inside /app/aurelia for changes.
-
-If gulp is running properly, it should diplay an information about serving files in localhost:9000, or a similar port.
+```bash
+gulp watch
+```
+If gulp is running properly, it should diplay an information about serving files in localhost:9000, or a similar port. This will generate the EcmaScript5 code into /static/script, and start monitoring source code inside /app/aurelia/src for changes.
 
 At this point, is possible to run also the Flask server, and visit the application that makes use of Aurelia:
+```bash
 env/bin/python server.py
+```
 
 ## Transpilation
 The spa-aurelia template is using babel, for transpilation.
