@@ -8,7 +8,7 @@ The pros of this approach, is that the EcmaScript6 source code is clearly separa
 
 ## Required software:
 * git 
-* [NodeJs](https://nodejs.org/) must be installed.
+* [NodeJs](https://nodejs.org/)
 * [Gulp task runner](http://gulpjs.com/)
 * [jspm](http://jspm.io/)
 
