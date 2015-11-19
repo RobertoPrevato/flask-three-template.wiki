@@ -25,7 +25,18 @@ First, it is necessary to run the commands to install npm and jspm packages:
 * npm install
 * jspm install -y
 
+Some dependencies require a connection to GitHub (this was a decision from Aurelia team); and therefore may require GitHub credentials, because of its download limit.
+
 > Note: sometimes, jspm gives error because its cache must be cleared. In this case; try to run: **jspm cc** and then again, **jspm install -y**
+
+When all dependencies are installed, cd into /app/aurelia and run this command:
+**gulp watch**
+This will generate the EcmaScript5 code into /static/script, and start monitoring source code inside /app/aurelia for changes.
+
+If gulp is running properly, it should diplay an information about serving files in localhost:9000, or a similar port.
+
+At this point, is possible to run also the Flask server, and visit the application that makes use of Aurelia:
+env/bin/python server.py
 
 ## Transpilation
 The spa-aurelia template is using babel, for transpilation.
