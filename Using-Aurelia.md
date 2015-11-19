@@ -49,4 +49,4 @@ env/bin/python server.py
 ```
 
 ## Aurelia official documentation
-Refer to the official [Aurelia documentation](aurelia.io/docs.html#/aurelia/framework/latest/doc/article/getting-started), for more information about how to use Aurelia.
+Refer to the official [Aurelia documentation](http://aurelia.io/docs.html#/aurelia/framework/latest/doc/article/getting-started), for more information about how to use Aurelia.
