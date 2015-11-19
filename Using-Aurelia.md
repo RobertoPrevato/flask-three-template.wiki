@@ -25,7 +25,9 @@ First, it is necessary to run the commands to install npm and jspm packages:
 * npm install
 * jspm install -y
 
-Some dependencies require a connection to GitHub (this was a decision from Aurelia team); and therefore may require GitHub credentials, because of its download limit.
+Some dependencies require a connection to GitHub (this was a decision from Aurelia team); and therefore may require GitHub credentials, because of its download limit. 
+
+> Note: Windows users may need to install the npm packages using the Git bash, if they installed git using the git-scm installer with default settings.
 
 > Note: sometimes, jspm gives error because its cache must be cleared. In this case; try to run: **jspm cc** and then again, **jspm install -y**
 
