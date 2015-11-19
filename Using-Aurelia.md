@@ -36,6 +36,8 @@ When all dependencies are installed, cd into /app/aurelia and run this command:
 ```bash
 gulp watch
 ```
+<img src="http://ugrose.com/content/demos/flask/gulp-watch.png" title="Gulp watch" />
+
 If gulp is running properly, it should diplay an information about serving files in localhost:9000, or a similar port. This will generate the EcmaScript5 code into /static/script, and start monitoring source code inside /app/aurelia/src for changes.
 
 At this point, is possible to run also the Flask server, and visit the application that makes use of Aurelia:
