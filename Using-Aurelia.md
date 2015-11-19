@@ -20,16 +20,19 @@ sudo npm install -g jspm
 ## Resolving dependencies
 First, it is necessary to run the commands to install npm and jspm packages:
 * cd into /app/aurelia
-* npm install
+* sudo npm install
 * cd into /app/static
-* npm install
-* jspm install -y
+* sudo npm install
+* sudo jspm install -y
 
 Some dependencies require a connection to GitHub (this was a decision from Aurelia team); and therefore may require GitHub credentials, because of its download limit. 
 
 > Note: Windows users may need to install the npm packages using the Git bash, if they installed git using the git-scm installer with default settings.
 
 > Note: sometimes, jspm gives error because its cache must be cleared. In this case; try to run: **jspm cc** and then again, **jspm install -y**
+
+<img src="http://ugrose.com/content/demos/flask/npm-install.png" title="npm install" />
+_The npm packages are installed properly_
 
 ## Starting the application server
 When all dependencies are installed, cd into /app/aurelia and run this command:
