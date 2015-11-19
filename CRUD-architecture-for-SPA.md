@@ -36,7 +36,7 @@ In order to implement a new administrative panel that takes advantage of the pro
 
 ### Administrative panel model
 Since the spa-humbular utilizes [Knockout](http://knockoutjs.com/) library for dual-way binding; to implement HTML views it`s basically needed to define models and html templates. To do so, the useful **extend** function from [Backbone](http://backbonejs.org/) has been adopted; to easily organize the reusable code in base instantiable objects; then extend those objects to define something like "derived classes".
-> **Note**: of course, in order to follow the "last shout of the hanged man" in terms of innovation, it is possible to use a transpiler and use the EcmaScript6 Class instead. But for the sake of simplicity, the humbular project template uses plain EcmaScript5 JavaScript.
+> **Note**: at the price of extra complexity, the spa-aurelia uses transpilation to generate EcmaScript5 code from EcmaScript6, so it is possible to use the ES6 Class instead. For the sake of simplicity, the humbular project template uses plain EcmaScript5 JavaScript.
 
 So, for example:
 ```js
