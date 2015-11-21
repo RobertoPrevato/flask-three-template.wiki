@@ -22,7 +22,6 @@ First, it is necessary to run the commands to install npm and jspm packages:
 * cd into /app/aurelia
 * sudo npm install
 * cd into /app/static
-* sudo npm install
 * sudo jspm install -y
 
 Some dependencies require a connection to GitHub (this was a decision from Aurelia team); and therefore may require GitHub credentials, because of its download limit. 
