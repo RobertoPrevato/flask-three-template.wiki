@@ -71,6 +71,15 @@ easy_install http://www.voidspace.org.uk/downloads/pycrypto26/pycrypto-2.6.win32
 ## MongoDB
 Any branch template other than the empty-project, requires also MongoDB, in order to work right after cloning the repository on the local machine. Of course the type of database can be changed by modifying the data access layer of the project template. This instruction applies only for those users who want to test the Flask project template right after cloning/copying the repository on their local machine. To install MongoDB, please refer to its [official documentation](https://docs.mongodb.org).
 
+## PyBabel
+Any branch template other than the empty-project, requires PyBabel, in order to use the included localization strategy. PyBabel is a tool used to generate `*.mo` files from `.po` files, for localization.
+
+To install PyBabel under Linux, a valid option is to use this command:
+```bash
+sudo apt-get install python-pybabel
+```
+For Windows users, please refer to Babel [official documentation](http://babel.pocoo.org/en/latest/installation.html).
+
 ## Finally
 Finally, run the server.py file using the python from the new environment. For example, from the command line would be:
 ```bash
