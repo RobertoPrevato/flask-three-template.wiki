@@ -63,7 +63,11 @@ env/bin/pip install pycrypto
 **Note for Windows users**:
 
 Installing the Crypto package under Windows is a bit more complicated than in Linux.
-I found that the easiest way is to use Python easy_install and the package provided by voidspace.org.uk:
+The recommended solution for those who want to use Python 3.x, is to use [PyCryptoDome](https://pycryptodome.readthedocs.io/en/latest/src/introduction.html); which can be installed as a replacement of Crypto using:
+```
+env\Scripts\pip.exe install pycryptodome
+```
+Otherwise, I found that the easiest way to use Crypto with Python 2.x under Windows is to use easy_install and the package provided by voidspace.org.uk:
 ```bash
 easy_install http://www.voidspace.org.uk/downloads/pycrypto26/pycrypto-2.6.win32-py2.7.exe
 ```
